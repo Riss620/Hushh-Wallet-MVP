@@ -1,0 +1,109 @@
+[
+  {
+    "id": "card1",
+    "type": "Personal Information",
+    "consent": "basic",
+    "data": {
+      "full_name": "Rishav Kumar",
+      "gender": "Male",
+      "email": "rishav@example.com",
+      "phone": "+91 9876543210",
+      "dob": "2003-05-20"
+    }
+  },
+  {
+    "id": "card2",
+    "type": "Shopping Preferences",
+    "consent": "standard",
+    "data": {
+      "favorite_brands": ["Nike", "Adidas", "Puma"],
+      "size": "Medium",
+      "budget": "₹1000 - ₹3000",
+      "color_preference": "Black / Blue"
+    }
+  },
+  {
+    "id": "card3",
+    "type": "Travel Preferences",
+    "consent": "standard",
+    "data": {
+      "preferred_airlines": ["IndiGo", "Vistara"],
+      "frequent_destinations": ["Delhi", "Bangalore"],
+      "travel_class": "Economy",
+      "passport_holder": true
+    }
+  },
+  {
+    "id": "card4",
+    "type": "Entertainment Preferences",
+    "consent": "standard",
+    "data": {
+      "favorite_genres": ["Action", "Sci-Fi", "Thriller"],
+      "streaming_apps": ["Netflix", "Prime Video"],
+      "music_preference": "Hip-Hop / LoFi"
+    }
+  },
+  {
+    "id": "card5",
+    "type": "Food & Dining Preferences",
+    "consent": "basic",
+    "data": {
+      "cuisine": ["Indian", "Chinese", "Italian"],
+      "diet_type": "Veg",
+      "spice_level": "Medium",
+      "favorite_dishes": ["Paneer Tikka", "Pasta"]
+    }
+  },
+  {
+    "id": "card6",
+    "type": "Health & Fitness Preferences",
+    "consent": "detailed",
+    "data": {
+      "workout_type": ["Gym", "Running"],
+      "steps_per_day": 8000,
+      "active_minutes": 45,
+      "health_goals": "Fat Loss"
+    }
+  },
+  {
+    "id": "card7",
+    "type": "Finance & Spending Behavior",
+    "consent": "detailed",
+    "data": {
+      "payment_methods": ["UPI", "Credit Card"],
+      "avg_monthly_spend": "₹12000",
+      "savings_behavior": "Moderate",
+      "investment_interest": ["Mutual Funds", "Crypto"]
+    }
+  },
+  {
+    "id": "card8",
+    "type": "Work & Productivity Preferences",
+    "consent": "standard",
+    "data": {
+      "work_style": "Remote",
+      "preferred_tools": ["Notion", "Slack", "VSCode"],
+      "peak_hours": "10 AM - 1 PM"
+    }
+  },
+  {
+    "id": "card9",
+    "type": "Device & App Preferences",
+    "consent": "basic",
+    "data": {
+      "phone_os": "Android",
+      "favorite_apps": ["Instagram", "YouTube"],
+      "push_notifications": true
+    }
+  },
+  {
+    "id": "card10",
+    "type": "Social & Communication Preferences",
+    "consent": "standard",
+    "data": {
+      "preferred_platforms": ["WhatsApp", "Telegram"],
+      "communication_style": "Short & Clear",
+      "active_hours": "Evenings"
+    }
+  }
+]
